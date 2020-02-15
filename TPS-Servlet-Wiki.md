@@ -6,8 +6,10 @@ Inoltre esse consentono l'estensione dei servizi in rete, e il web server agisce
 ## Container
 Un ****container**** è un ambiente software in grado di eseguire le servlet. Il container può essere parte di un web server  oppure può essere all’interno di un Application Server. Esistono vari servler engine, come ****Tomcat****.
 
-Metodi utilizzate:
+## Metodi utilizzati visti a lezione:
 
-- doPost (HttpServletRequest request, HttpServletResponse response) ------>
-- doGet (HttpServletRequest request, HttpServletResponse response) ------>
+- doGet (HttpServletRequest request, HttpServletResponse response)
+       ---> Recupera le informazioni identificate da una richiesta Uniform Resource Identifier (URI).
+- doPost (HttpServletRequest request, HttpServletResponse response) 
+       ---> Richiede che il server passi il corpo della richiesta alla risorsa identificata dall'URI della richiesta per l'elaborazione.
 
